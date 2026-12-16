@@ -148,7 +148,7 @@ File mẫu đã sinh sẵn: [sample-output/extracted_iocs.json](sample-output/ex
 python3 -m unittest -v
 ```
 
-Kết quả mong đợi: `Ran 19 tests ... OK`. Các test chính:
+Kết quả mong đợi: `OK` (19 test của Bước 1; sau Bước 2 tổng cộng là 34). Các test chính:
 
 - `test_r4_expected_indicators`: R4 phải ra đúng 2 IP; IP kẻ tấn công
   `192.168.20.10` xuất hiện 87 lần, chỉ trong payload, từ 07:33:15 28/10 đến

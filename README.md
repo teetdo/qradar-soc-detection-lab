@@ -124,10 +124,14 @@ For the network topology, VM requirements, and build order, see [Lab Setup](lab-
 
 A Python companion that reads QRadar CSV/JSON exports, extracts and validates
 IOCs, and (in later stages) enriches, correlates, scores and reports them.
-Stage 1 (IOC extraction, standard library only) is done:
+Stage 1 (IOC extraction) and stage 2 (VirusTotal / AbuseIPDB enrichment
+with caching, rate limiting and explicit `UNKNOWN` / `NOT_APPLICABLE`
+statuses) are done, using the standard library only:
 
 ```bash
 python3 -m ti_platform extract evidence/R4_login_sequence.csv.csv
+cp .env.example .env   # add VT_API_KEY / ABUSEIPDB_API_KEY
+python3 -m ti_platform enrich output/extracted_iocs.json
 python3 -m unittest -v
 ```
 
