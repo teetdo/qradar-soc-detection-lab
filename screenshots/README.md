@@ -29,7 +29,7 @@ real account names even where the original local screenshot contains them.
 |---|---|---|
 | R2b test-stack configuration | [`Screenshot 2026-11-17 141453.png`](Screenshot%202026-11-17%20141453.png) | Documents the CRE rule for distinct Destination Ports |
 | R2b rule action and response configuration | [`Screenshot 2026-11-17 142733.png`](Screenshot%202026-11-17%20142733.png) | Shows rule behavior and enablement |
-| R3 Phase 1 recon AQL view | [`Screenshot 2026-11-19 225755.png`](Screenshot%202026-11-19%20225755.png) | Shows Source IP `192.168.20.10` and Destination Port data for pfSense recon |
+| R3 Phase 1 recon AQL view | [`Screenshot 2026-11-19 225755.png`](Screenshot%202026-11-19%20225755.png) | Shows Source IP `192.168.20.10` and Destination Port data for pfSense recon; the Linux log source hostname is redacted as `<LINUX_HOST>` |
 
 ## Windows RDP and post-exploitation
 
