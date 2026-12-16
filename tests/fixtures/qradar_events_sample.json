@@ -1,0 +1,32 @@
+{
+  "_source": "Converted from real rows of evidence/R4_login_sequence.csv.csv into the shape of a QRadar Ariel search result (AQL aliases). Not invented data.",
+  "events": [
+    {
+      "starttime": 1793172867460,
+      "devicetime": 1793172877000,
+      "sourceip": "192.168.10.20",
+      "destinationip": "192.168.10.20",
+      "logsource": "SIM Generic Log DSM-7 :: qradar",
+      "eventname": "Unknown Generic Log Event",
+      "payload": "<38>Oct 28 07:34:37 labhost sshd[5260]: Accepted password for labuser from 192.168.20.10 port 39112 ssh2"
+    },
+    {
+      "starttime": 1793172784991,
+      "devicetime": 1793172795000,
+      "sourceip": "192.168.10.20",
+      "destinationip": "192.168.10.20",
+      "logsource": "SIM Generic Log DSM-7 :: qradar",
+      "eventname": "Unknown Generic Log Event",
+      "payload": "<38>Oct 28 07:33:15 labhost sshd[5254]: Failed password for labuser from 192.168.20.10 port 51024 ssh2"
+    },
+    {
+      "starttime": 1793172846554,
+      "devicetime": 1793172842000,
+      "sourceip": "192.168.10.20",
+      "destinationip": "192.168.10.20",
+      "logsource": "SIM Generic Log DSM-7 :: qradar",
+      "eventname": "Unknown Generic Log Event",
+      "payload": "<38>Oct 28 07:34:02 labhost sshd[5254]: Failed password for labuser from 192.168.20.10 port 51024 ssh2"
+    }
+  ]
+}

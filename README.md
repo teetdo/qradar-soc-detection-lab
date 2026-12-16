@@ -120,6 +120,24 @@ For the network topology, VM requirements, and build order, see [Lab Setup](lab-
 
 ---
 
+## Extension: Threat Intelligence & IOC Investigation Platform (in progress)
+
+A Python companion that reads QRadar CSV/JSON exports, extracts and validates
+IOCs, and (in later stages) enriches, correlates, scores and reports them.
+Stage 1 (IOC extraction, standard library only) is done:
+
+```bash
+python3 -m ti_platform extract evidence/R4_login_sequence.csv.csv
+python3 -m unittest -v
+```
+
+On the R4 export it recovers the real attacker IP `192.168.20.10` from the
+payload, even though QRadar's Source IP field shows the victim because of the
+catch-all DSM. Roadmap and step-by-step notes (Vietnamese):
+[`docs/ti-platform/`](docs/ti-platform/README.md).
+
+---
+
 ## Skills Demonstrated
 
 - **SIEM Engineering** — Custom Rules Engine authoring, AQL query writing, DSM/Log Source configuration and troubleshooting
