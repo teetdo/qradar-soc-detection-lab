@@ -21,3 +21,8 @@ screenshots/Screenshot *.png
 !screenshots/Screenshot 2026-11-19 225755.png
 !screenshots/Screenshot 2026-11-21 115251.png
 !screenshots/Screenshot 2026-11-21 115330.png
+
+# TI platform run output (regenerate with: python -m ti_platform extract ...)
+output/
+__pycache__/
+*.pyc
