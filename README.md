@@ -142,8 +142,28 @@ qradar-soc-detection-lab-starter/
 ├── lab-setup/              # Environment build and network design
 ├── lessons-learned/        # Troubleshooting journal
 ├── playbooks/              # Brute-force incident response guidance
-└── screenshots/            # Lab topology and QRadar evidence
+├── screenshots/            # Lab topology and QRadar evidence
+└── tools/                  # Evidence inspection and redaction checks
 ```
+
+---
+
+## Verifying the Evidence
+
+QRadar CSV exports have no header row and carry each payload three times: as
+text, base64, and a hex dump. `tools/inspect_csv.py` (Python 3.8+, standard
+library only) summarises an export, decodes the payload columns, and flags any
+identifier you pass with `--sensitive`, including ones hidden in base64 or hex.
+
+```bash
+python tools/inspect_csv.py evidence/R4_login_sequence.csv.csv
+python tools/inspect_csv.py evidence/*.csv --sensitive <REAL_HOSTNAME>
+cd evidence && sha256sum -c evidence_hashes.sha256
+```
+
+The script exits with `1` when a sensitive token is found, so it can gate a
+commit or CI job. `.gitattributes` keeps `evidence/` byte-identical on every OS
+so the SHA-256 manifest verifies after a Windows checkout.
 
 ---
 
