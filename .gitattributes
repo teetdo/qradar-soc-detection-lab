@@ -1,0 +1,2 @@
+# Evidence must stay byte-identical so SHA-256 verification works on every OS.
+evidence/** -text
